@@ -1,0 +1,16 @@
+[
+    {
+        "professor": "christian nunes duarte",
+        "laboratorio": "Lab 1",
+        "data": "17/08/2026",
+        "horario_inicio": "08:00",
+        "horario_fim": "10:00"
+    },
+    {
+        "professor": "ghhf",
+        "laboratorio": "Lab 1",
+        "data": "18/08/2026",
+        "horario_inicio": "08:00",
+        "horario_fim": "10:00"
+    }
+]
